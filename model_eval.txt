@@ -1,0 +1,27 @@
+ОТЧЕТ ПО ОЦЕНКЕ МОДЕЛИ КРЕДИТНОГО СКОРИНГА
+==================================================
+
+1 И 3: ROC AUC SCORE (TRAIN vs TEST)
+--------------------------------------------------
+ROC AUC Score (Train): 0.9047
+ROC AUC Score (Test) : 0.8632
+
+
+2: CLASSIFICATION REPORT (Threshold = 0.5)
+--------------------------------------------------
+              precision    recall  f1-score   support
+
+           0       0.81      0.84      0.83      2451
+           1       0.79      0.74      0.76      1896
+
+    accuracy                           0.80      4347
+   macro avg       0.80      0.79      0.79      4347
+weighted avg       0.80      0.80      0.80      4347
+
+
+4: CONFUSION MATRIX (Threshold = 0.5)
+--------------------------------------------------
+True Positives: 1404
+True Negatives: 2070
+False Positives: 381
+False Negatives: 492
